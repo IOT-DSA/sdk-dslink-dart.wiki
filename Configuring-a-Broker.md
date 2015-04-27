@@ -13,6 +13,7 @@ Brokers have multiple configuration options. Edit your `broker.json` file to con
 ```json
 {
   "host": "0.0.0.0",
-  "port": 8080
+  "port": 8080,
+  "link_prefix": "broker-"
 }
 ```
